@@ -16,9 +16,19 @@
   };
   services.mainsail = {
     enable = true;
-    nginx.extraConfig = ''
-      client_max_body_size 2G;
-    '';
+    nginx = {
+      locations = {
+        "/webcam/snapshot" = {
+          proxyPass = "http://127.0.0.1:8080/snapshot";
+        };
+         "/webcam/stream" = {
+           proxyPass = "http://127.0.0.1:8080/stream";
+         };
+      };
+      extraConfig = ''
+        client_max_body_size 2G;
+      '';
+    };
   };
   networking.firewall = {
     allowedTCPPorts = [80 config.services.moonraker.port];
@@ -53,6 +63,7 @@
     };
   };
 
+  # Adapted from https://github.com/rcambrj/dotfiles/blob/489d3691fbf5e8d6beb9c8d643e15e5ac6f51608/hosts/elderberry/ustreamer.nix
   services.ustreamer = {
     enable = true;
     device = "/dev/v4l/by-id/usb-046d_Logi_Group_Camera_91CD0AE5-video-index0";
