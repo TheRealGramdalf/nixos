@@ -73,7 +73,7 @@
       "--desired-fps=10"
 
       "--format=MJPEG"
-      "--encoder=HW" # Use pre-encoded MJPEG frames directly from camera hardware (?)
+      #"--encoder=HW" # Use pre-encoded MJPEG frames directly from camera hardware (?)
     ];
   };
 
