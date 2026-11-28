@@ -67,10 +67,10 @@
   services.ustreamer = {
     enable = true;
     device = "/dev/v4l/by-id/usb-046d_Logi_Group_Camera_91CD0AE5-video-index0";
-    # v4l2-ctl --dev /dev/video0 --list-formats-ext
+    # v4l2-ctl --dev /dev/v4l/by-id/usb-046d_Logi_Group_Camera_91CD0AE5-video-index0 --list-formats-ext
     extraArgs = [
       "--resolution=1920x1080"
-      "--desired-fps=30"
+      "--desired-fps=10"
 
       "--format=MJPEG"
       "--encoder=HW" # Use pre-encoded MJPEG frames directly from camera hardware (?)
