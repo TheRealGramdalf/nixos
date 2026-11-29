@@ -71,6 +71,8 @@
     extraArgs = [
       "--resolution=1920x1080"
       "--desired-fps=10"
+      "--slowdown"
+      "--tcp-nodelay"
 
       "--format=MJPEG"
       #"--encoder=HW" # Use pre-encoded MJPEG frames directly from camera hardware (?)
