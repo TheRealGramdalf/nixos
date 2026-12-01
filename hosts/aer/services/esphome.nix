@@ -13,12 +13,12 @@
   };
 
     services.traefik.routing.extraFiles."esphome".settings = {
-    http.routers."auth" = {
-      service = "auth";
+    http.routers."esphome" = {
+      service = "esphome";
       rule = "Host(`esphome.${config.networking.fqdn}`)";
       middlewares = "local-only";
     };
-    http.services."auth".loadBalancer = {
+    http.services."esphome".loadBalancer = {
       servers = [{url = "http://${config.services.esphome.address}:${toString config.services.esphome.port}";}];
       # https://github.com/esphome/esphome/blob/dev/docker/Dockerfile#L52-L53
       #healthcheck.path = "/version";
