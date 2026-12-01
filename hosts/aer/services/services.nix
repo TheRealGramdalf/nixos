@@ -25,5 +25,6 @@
     ./mindwtr-cloud.nix
     ./mindwtr-web.nix
     ./languagetool.nix
+    ./esphome.nix
   ];
 }
