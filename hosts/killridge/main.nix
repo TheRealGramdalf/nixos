@@ -9,12 +9,8 @@
 
   argon = {
     ipk = builtins.fetchurl {
-      url = "https://github.com/jerrykuku/luci-theme-argon/releases/download/v2.3.2/luci-theme-argon_2.3.2-r20250207_all.ipk";
-      hash = "sha256:0csaa17wln1sy4x6v7dj2w6ly7v8s7xznxwhgb411mll1yxycdl8";
-    };
-    config-ipk = builtins.fetchurl {
-      url = "https://github.com/jerrykuku/luci-app-argon-config/releases/download/v0.9/luci-app-argon-config_0.9_all.ipk";
-      hash = "sha256:1mgz9a3b51m0mwr36y4105wfmqk97gnw0ilrx85df0fd6ddhb35x";
+      url = "https://github.com/jerrykuku/luci-theme-argon/releases/download/v3.1.4/luci-theme-argon_3.1.4_all.ipk";
+      hash = "sha256-0+xWnMqFbDTJpjnTLXx7d0MZAniRp5c2/EObHZLtbj4=";
     };
     deps = [
       "luci-compat"
@@ -33,7 +29,7 @@
   config =
     profiles.identifyProfile "linksys_wrt1900ac-v1"
     // {
-      release = "24.10.0";
+      release = "25.12.6";
       extraImageName = "killridge-ap";
       packages =
         [
@@ -49,7 +45,6 @@
         ## Sub-optimally add extra ipk files to install (this takes up unneeded space)
         mkdir -p $out/root/extraPackages
         cp ${argon.ipk} $out/root/extraPackages/
-        cp ${argon.config-ipk} $out/root/extraPackages/
 
         # Add argon backgrounds
         mkdir -p $out/www/luci-static/argon/background
