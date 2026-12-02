@@ -10,6 +10,7 @@
         default_area = "menupanel";
       };
     };
+    "dom.webserial.enable" = true;
   };
   programs.firefox.profiles."gramdalf" = {
     search = {
