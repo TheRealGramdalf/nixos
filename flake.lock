@@ -136,11 +136,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1772408722,
-        "narHash": "sha256-rHuJtdcOjK7rAHpHphUb1iCvgkU3GpfvicLMwwnfMT0=",
+        "lastModified": 1793576659,
+        "narHash": "sha256-V1h85lUaJBQoHFrB2vpXZOE0Ju1MYSnIpsehoVZYlDo=",
         "owner": "hercules-ci",
         "repo": "flake-parts",
-        "rev": "f20dc5d9b8027381c474144ecabc9034d6a839a3",
+        "rev": "ea2630b7470978622c7689a1ff75d2b389175399",
         "type": "github"
       },
       "original": {
@@ -366,11 +366,11 @@
         "systems": "systems_4"
       },
       "locked": {
-        "lastModified": 1795193612,
-        "narHash": "sha256-c0EpZm57mFUxSA8jKAm1M+QOGyxxFprJg7AXmc1Z45o=",
+        "lastModified": 1796212106,
+        "narHash": "sha256-LP3lUyQHgvZgXLET3BUfl8M7Oj84H2z+RIk1vEWlm7I=",
         "owner": "astro",
         "repo": "nix-openwrt-imagebuilder",
-        "rev": "b1f8dfa60794041b3da0e647bc2fc5addc3811b0",
+        "rev": "c20d14da9b47416eb7a8b6c96c9a3666be269977",
         "type": "github"
       },
       "original": {
