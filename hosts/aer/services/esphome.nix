@@ -1,6 +1,6 @@
 {
   config,
-  lib,
+  pkgs,
   ...
 }: {
   # Statedir is hardcoded in the nixosmodule to `/var/lib/esphome` for some reason
@@ -12,7 +12,9 @@
     environmentFile = "/persist/secrets/esphome/environment";
   };
 
-    services.traefik.routing.extraFiles."esphome".settings = {
+  systemd.services."esphome".path = [pkgs.cmake];
+
+  services.traefik.routing.extraFiles."esphome".settings = {
     http.routers."esphome" = {
       service = "esphome";
       rule = "Host(`esphome.${config.networking.fqdn}`)";
