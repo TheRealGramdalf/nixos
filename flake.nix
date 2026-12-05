@@ -22,6 +22,10 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    nixpkgs-patcher = {
+      url = "github:gepbird/nixpkgs-patcher";
+    };
+
     openwrt-imagebuilder = {
       url = "github:astro/nix-openwrt-imagebuilder";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -49,6 +53,11 @@
       url = "github:Lxtharia/minegrub-world-sel-theme";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    nixpkgs-patch-esphome-fhs-env = {
+      url = "https://github.com/NixOS/nixpkgs/commit/6e6f969d403e39ad3d6e133041adc2da7e0f07be.diff";
+      flake = false;
+    };
   };
 
   outputs = inputs @ {
@@ -61,6 +70,7 @@
   # Create convenience shorthands
   let
     stableNixosSystem = nixpkgs-stable.lib.nixosSystem;
+    patchedNixosSystem = inputs.nixpkgs-patcher.lib.nixosSystem;
     inherit (nixpkgs.lib) nixosSystem;
     tome = import ./lib/main.nix inputs.nixpkgs.lib;
     x86pkgs = nixpkgs.legacyPackages.x86_64-linux;
@@ -166,12 +176,13 @@
           home-manager.nixosModules.home-manager
         ];
       };
-      "aer" = nixosSystem {
+      "aer" = patchedNixosSystem {
         specialArgs = {
           inherit inputs;
           inherit tome;
           stability = "unstable";
         };
+        nixpkgsPatcher.inputs = inputs;
         modules = [
           ./hosts/aer/main.nix
           ./mods/nixos/main.nix
