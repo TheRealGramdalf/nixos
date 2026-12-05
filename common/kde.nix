@@ -1,4 +1,4 @@
-{stability, ...}: {
+{
   imports = [
     ./printing.nix
   ];
@@ -10,7 +10,7 @@
   };
   ##TODO check
   #qt.style = "breeze";
-  
+
   services.displayManager.plasma-login-manager.enable = true;
 
   networking = {
@@ -45,28 +45,14 @@
       alsa.enable = false;
     };
     # Printing, mDNS etc
-    avahi =
-      {
-        enable = true;
-        nssmdns4 = false;
-        nssmdns6 = false;
-      }
-      // (
-        if (stability == "unstable")
-        then
-          # Enable publishing
-          {
-            settings.publish = {
-              disable-publishing = false;
-              publish-addresses = true;
-            };
-          }
-        else {
-          publish = {
-            enable = true;
-            addresses = true;
-          };
-        }
-      );
+    avahi = {
+      enable = true;
+      nssmdns4 = false;
+      nssmdns6 = false;
+      settings.publish = {
+        disable-publishing = false;
+        publish-addresses = true;
+      };
+    };
   };
 }
