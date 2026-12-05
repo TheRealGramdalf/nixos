@@ -10,7 +10,7 @@
   argon = {
     ipk = builtins.fetchurl {
       url = "https://github.com/jerrykuku/luci-theme-argon/releases/download/v3.1.4/luci-theme-argon_3.1.4_all.ipk";
-      hash = "sha256-0+xWnMqFbDTJpjnTLXx7d0MZAniRp5c2/EObHZLtbj4=";
+      sha256 = "sha256-0+xWnMqFbDTJpjnTLXx7d0MZAniRp5c2/EObHZLtbj4=";
     };
     deps = [
       "luci-compat"
