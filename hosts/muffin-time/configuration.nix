@@ -37,7 +37,9 @@
     # Need I explain?
     tuxpaint
   ];
-  nixpkgs.config.permittedInsecurePackages = [];
+  nixpkgs.config.permittedInsecurePackages = [
+    "firefox-esr-140-bin-unwrapped-140.17.0esr" # zotero
+  ];
 
   users.mutableUsers = false;
   users.groups."muffin" = {};
