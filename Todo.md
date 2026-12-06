@@ -24,6 +24,7 @@ Add release note links
 - Grafana https://grafana.com/docs/grafana/latest/whatsnew/
 - Grafana Alloy https://github.com/grafana/alloy/blob/main/CHANGELOG.md
 - Grafana Loki https://grafana.com/docs/loki/latest/release-notes/ https://grafana.com/docs/loki/latest/setup/upgrade/
+- ZFS https://github.com/openzfs/zfs/releases
 
 
 https://cr0x.net/en/zfs-snapshot-deletion-wont-delete/
