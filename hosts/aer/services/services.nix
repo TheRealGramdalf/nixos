@@ -18,7 +18,7 @@
     ./loki.nix
     ./minecraft.nix
     #./wazuh.nix
-    ./wazuh-docker.nix
+    #./wazuh-docker.nix
     #./timekpr-webui.nix
     ./actual.nix
     ./ollama.nix
