@@ -47,8 +47,24 @@ in {
 
   environment.etc."alloy/journal.alloy".text = ''
     loki.source.journal "syslog" {
+      relabel_rules = loki.relabel.journal.rules
       forward_to    = [loki.write.logging.receiver]
+      max_age       = "12h"
+      labels        = {
+        job  = "systemd-journal",
+        host = constants.hostname,
+      }
     }
+
+    loki.relabel "journal" {
+      forward_to = []
+      
+      rule {
+        source_labels = ["__journal__systemd_unit"]
+        target_label  = "unit"
+      }
+    }
+
     loki.write "logging" {
       endpoint {
         url = "https://loki.${config.networking.fqdn}/loki/api/v1/push"
