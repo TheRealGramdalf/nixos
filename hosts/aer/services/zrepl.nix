@@ -36,7 +36,7 @@
               }
             ];
             keep_sender = [
-              {type = "not_replicated";}
+              #{type = "not_replicated";}
               {
                 count = 10;
                 type = "last_n";
