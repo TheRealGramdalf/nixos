@@ -337,6 +337,18 @@
         "url": "https://github.com/NixOS/nixpkgs/commit/6e6f969d403e39ad3d6e133041adc2da7e0f07be.diff"
       }
     },
+    "nixpkgs-patch-freecad-update": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-wgrvDoNHEOja9Ha8bNlvwxTCMJRurlhH45Xn6jhiA38=",
+        "type": "file",
+        "url": "https://github.com/NixOS/nixpkgs/commit/e28d9c7eb6bfffeccdeed9f0ca261f768d981c48.diff"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://github.com/NixOS/nixpkgs/commit/e28d9c7eb6bfffeccdeed9f0ca261f768d981c48.diff"
+      }
+    },
     "nixpkgs-patcher": {
       "locked": {
         "lastModified": 1793529490,
@@ -418,6 +430,7 @@
         "nixos-hardware": "nixos-hardware",
         "nixpkgs": "nixpkgs_2",
         "nixpkgs-patch-esphome-fhs-env": "nixpkgs-patch-esphome-fhs-env",
+        "nixpkgs-patch-freecad-update": "nixpkgs-patch-freecad-update",
         "nixpkgs-patcher": "nixpkgs-patcher",
         "nixpkgs-stable": "nixpkgs-stable",
         "openwrt-imagebuilder": "openwrt-imagebuilder",
