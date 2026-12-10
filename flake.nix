@@ -58,6 +58,11 @@
       url = "https://github.com/NixOS/nixpkgs/commit/6e6f969d403e39ad3d6e133041adc2da7e0f07be.diff";
       flake = false;
     };
+
+    nixpkgs-patch-freecad-update = {
+      url = "https://github.com/NixOS/nixpkgs/commit/e28d9c7eb6bfffeccdeed9f0ca261f768d981c48.diff";
+      flake = false;
+    };
   };
 
   outputs = inputs @ {
@@ -145,11 +150,12 @@
           home-manager.nixosModules.home-manager
         ];
       };
-      "aerwiar" = nixosSystem {
+      "aerwiar" = patchedNixosSystem {
         specialArgs = {
           inherit inputs;
           stability = "unstable";
         };
+        nixpkgsPatcher.inputs = inputs;
         modules = [
           nixos-hardware.nixosModules.framework-16-7040-amd
           ./hosts/aerwiar/main.nix
