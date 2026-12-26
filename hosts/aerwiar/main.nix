@@ -13,6 +13,7 @@
     ../../common/treewide-defaults.nix
     ../../common/kde.nix
     ../../common/laptop.nix
+    ../../common/iphone.nix
 
     # Host-specific config
     ./hardware.nix
