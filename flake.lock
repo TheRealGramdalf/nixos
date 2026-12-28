@@ -340,13 +340,13 @@
     "nixpkgs-patch-freecad-update": {
       "flake": false,
       "locked": {
-        "narHash": "sha256-wgrvDoNHEOja9Ha8bNlvwxTCMJRurlhH45Xn6jhiA38=",
+        "narHash": "sha256-hozBiy3o5nh+a8s+R2etWDCycVkvP0MKE1n6vHr57Iw=",
         "type": "file",
-        "url": "https://github.com/NixOS/nixpkgs/commit/e28d9c7eb6bfffeccdeed9f0ca261f768d981c48.diff"
+        "url": "https://github.com/NixOS/nixpkgs/commit/02eb2dc07894ccc74a8e71af318ed218d365e46b.diff"
       },
       "original": {
         "type": "file",
-        "url": "https://github.com/NixOS/nixpkgs/commit/e28d9c7eb6bfffeccdeed9f0ca261f768d981c48.diff"
+        "url": "https://github.com/NixOS/nixpkgs/commit/02eb2dc07894ccc74a8e71af318ed218d365e46b.diff"
       }
     },
     "nixpkgs-patcher": {
