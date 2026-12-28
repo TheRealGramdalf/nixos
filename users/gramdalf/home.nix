@@ -24,6 +24,7 @@
       NH_FLAKE = "nix";
     };
     packages = with pkgs; [
+      finamp
       zoom-us
       ardour
       lsp-plugins
