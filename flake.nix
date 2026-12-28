@@ -60,7 +60,7 @@
     };
 
     nixpkgs-patch-freecad-update = {
-      url = "https://github.com/NixOS/nixpkgs/commit/e28d9c7eb6bfffeccdeed9f0ca261f768d981c48.diff";
+      url = "https://github.com/NixOS/nixpkgs/commit/02eb2dc07894ccc74a8e71af318ed218d365e46b.diff";
       flake = false;
     };
   };
