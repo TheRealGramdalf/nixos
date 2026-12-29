@@ -26,7 +26,7 @@
       blender
       gimp
       #calibre
-      drawio
+      # drawio # https://nixpk.gs/pr-tracker.html?pr=607248
       spotify
       # Utilities
       inkscape
