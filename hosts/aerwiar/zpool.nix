@@ -60,6 +60,13 @@ in {
             mountpoint = "legacy"; # See https://github.com/nix-community/disko/issues/298#issuecomment-1949322912
           };
         };
+        "ephemeral/nix/build" = {
+          type = "zfs_fs";
+          options = {
+            sync = "disabled"; # this should be safe since build products are copied out when completed, and incomplete builds are discarded
+            mountpoint = "/nix/var/nix/build"; # Not needed for initial boot
+          };
+        };
         "safe" = {
           type = "zfs_fs";
           options = {
