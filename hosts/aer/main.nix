@@ -30,5 +30,6 @@
     neovim
     tmux # Detached shell sessions
     smartmontools # SMART monitoring for block devices
+    rsgain # replaygain 2.0 tagger
   ];
 }
