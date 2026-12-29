@@ -59,7 +59,6 @@
       #celeste
       jellyfin-web
       #pika-backup
-      proton-vpn
       #nextcloud-client
       # File editors
       audacity
@@ -67,7 +66,7 @@
       blender
       gimp
       #calibre # https://github.com/NixOS/nixpkgs/issues/305577
-      drawio
+      # drawio # https://nixpk.gs/pr-tracker.html?pr=607248
       # Utilities
       btop
       inkscape
@@ -98,10 +97,8 @@
       nautilus
       simple-scan
       #gnome-connections
-      gnome-secrets
       gnome-font-viewer
       obs-studio
-      tauon
       # Partition tools
       testdisk
       gparted
