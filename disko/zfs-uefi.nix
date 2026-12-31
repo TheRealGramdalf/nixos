@@ -65,6 +65,13 @@ in {
             mountpoint = "legacy";
           };
         };
+        "ephemeral/nix/build" = {
+          type = "zfs_fs";
+          options = {
+            sync = "disabled"; # this should be safe since build products are copied out when completed, and incomplete builds are discarded
+            mountpoint = "/nix/var/nix/build"; # Not needed for initial boot
+          };
+        };
         "safe" = {
           type = "zfs_fs";
           options = {
