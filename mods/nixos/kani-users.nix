@@ -71,7 +71,7 @@
       enable = true;
       settings = {
         version = "2";
-        default_shell = config.users.defaultUserShell;
+        default_shell = lib.getExe config.users.defaultUserShell;
         kanidm = {
           # In version 2, this is under `kanidm`
           pam_allowed_login_groups = [cfg.login.group];
