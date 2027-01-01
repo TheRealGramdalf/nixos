@@ -214,6 +214,16 @@
           ./mods/nixos/main.nix
         ];
       };
+      "isthmus" = nixosSystem {
+        specialArgs = {
+          inherit inputs;
+          stability = "unstable";
+        };
+        modules = [
+          ./hosts/isthmus
+          ./mods/nixos/main.nix
+        ];
+      };
       "iso" = nixosSystem {
         system = "x86_64-linux";
         specialArgs = {stability = "unstable";};
