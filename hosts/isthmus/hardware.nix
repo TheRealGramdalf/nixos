@@ -1,6 +1,7 @@
 {
   boot.initrd.availableKernelModules = ["xhci_pci" "ahci" "usbhid" "uas" "sd_mod"];
   boot.kernelModules = ["kvm-intel"];
+  boot.loader.efi.canTouchEfiVariables = true;
 
   fileSystems."/" = {
     device = "isthmus-zroot/system-state";
