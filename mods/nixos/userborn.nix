@@ -50,7 +50,12 @@ let
         start = r.startGid;
         inherit (r) count;
       }) opts.subGidRanges;
-    }) (lib.filterAttrs (_: u: u.enable) config.users.users);
+    }) (lib.filterAttrs (_: u: u.enable
+    
+    # exclude if user is external
+    || !(builtins.elem u.name config.users.kani-users.users)
+
+    ) config.users.users);
   };
 
   userbornConfigJson = pkgs.writeText "userborn.json" (builtins.toJSON userbornConfig);
@@ -88,6 +93,9 @@ let
 
 in
 {
+
+  # Replace the upstream module
+  disabledModules = [ "services/system/userborn.nix" ];
 
   options.services.userborn = {
 
