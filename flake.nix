@@ -219,6 +219,7 @@
         specialArgs = {stability = "unstable";};
         modules = [
           ./common/tomeutils.nix
+          ./common/treewide-defaults.nix
           ({modulesPath, ...}: {
             imports = [
               "${modulesPath}/installer/cd-dvd/installation-cd-minimal.nix"
