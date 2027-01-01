@@ -23,6 +23,7 @@ checkhosts:
   nix eval .#nixosConfigurations.aerwiar.config.system.build.toplevel --keep-going
   nix eval .#nixosConfigurations.atreus.config.system.build.toplevel --keep-going
   nix eval .#nixosConfigurations.muffin-time.config.system.build.toplevel --keep-going
+  nix eval .#nixosConfigurations.isthmus.config.system.build.toplevel --keep-going
 
 genhostid:
   head -c4 /dev/urandom | od -A none -t x4
