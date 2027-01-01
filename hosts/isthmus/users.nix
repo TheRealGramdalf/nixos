@@ -1,4 +1,4 @@
-{inputs, ...}: {
+{inputs, config, ...}: {
   home-manager = {
     useGlobalPkgs = true;
     useUserPackages = true;
@@ -30,7 +30,7 @@
 
   environment.etc = {
     "profiles/per-user/gramdalf@auth.aer.dedyn.io" = {
-      source = "/etc/profiles/per-user/c0730ec7-6d22-4744-ad68-19154d4b5125";
+      source = config.environment.etc."profiles/per-user/cbe7b78d-c5ac-48cc-9615-b8117b4d4b77".source;
     };
   };
 }
