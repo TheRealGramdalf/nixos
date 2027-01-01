@@ -5,5 +5,6 @@
   
   services.bootvine = {
     enable = true;
+    kmscon.enable = true;
   };
 }
