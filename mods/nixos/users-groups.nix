@@ -146,7 +146,7 @@ let
           apply =
             x:
             assert (
-              stringLength x < 32 || abort "Username '${x}' is longer than 31 characters which is not allowed!"
+              stringLength x < 256 || abort "Username '${x}' is longer than 255 characters which is not allowed!"
             );
             x;
           description = ''
@@ -674,6 +674,9 @@ in
       [ "users" "users" "root" "initialHashedPassword" ]
     )
   ];
+
+
+  disabledModules = [ "config/users-groups.nix" ];
 
   ###### interface
   options = {
