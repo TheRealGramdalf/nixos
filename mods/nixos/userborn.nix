@@ -53,7 +53,7 @@ let
     }) (lib.filterAttrs (_: u: u.enable
     
     # exclude if user is external
-    || !(builtins.elem u.name config.tome.kani-users.users)
+    && !(builtins.elem u.name config.tome.kani-users.users)
 
     ) config.users.users);
   };
