@@ -222,6 +222,7 @@
         modules = [
           ./hosts/isthmus
           ./mods/nixos/main.nix
+          home-manager.nixosModules.home-manager
         ];
       };
       "iso" = nixosSystem {
