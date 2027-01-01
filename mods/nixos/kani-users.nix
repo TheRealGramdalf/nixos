@@ -1,7 +1,7 @@
 {lib, config, ...}: {
   options.users.kani-users = {
     users = lib.mkOption {
-      type = lib.listOf lib.str;
+      type = lib.types.listOf lib.types.str;
       default = [];
       description = ''
         Users managed externally via Kanidm. These are filtered out in the userborn module so the attributes exist
