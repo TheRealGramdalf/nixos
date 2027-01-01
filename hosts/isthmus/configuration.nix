@@ -7,4 +7,5 @@
     enable = true;
     kmscon.enable = true;
   };
+  tomeutils.vapor.enable = true;
 }
