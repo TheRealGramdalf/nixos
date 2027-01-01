@@ -66,7 +66,7 @@ Built-In Media 	3 x ESP32 Development Board
 Processor Brand 	Espressif
 CPU Model Number 	ESP32
 Unit Count 	3 Count
-Manufacturer Contact Information 	ELEGOO Offcial service
+Manufacturer Contact Information 	ELEGOO Official service
 Manufacturer 	ELEGOO 
 ASIN 	B0D8SXGL9C 
 Processor Series 	A33 ARM Cortexâ ¢ A7 Quad Core

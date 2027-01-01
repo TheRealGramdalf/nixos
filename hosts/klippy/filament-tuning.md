@@ -13,7 +13,7 @@ Temp tower:
 
 Flow ratio:
 - Test type: YOLO
-- Top surface patter: archimedian chords
+- Top surface pattern: archimedean chords
 - Requires brim or ears, they won't stick properly otherwise
 
 PA tower:
