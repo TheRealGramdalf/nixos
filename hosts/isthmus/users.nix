@@ -14,6 +14,7 @@
   users.users."gramdalf@auth.aer.dedyn.io" = {
     isNormalUser = true;
     group = "nogroup";
+    home = "/home/gramdalf@auth.aer.dedyn.io";
   };
 
   services.userborn.enable = true;
