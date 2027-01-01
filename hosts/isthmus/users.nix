@@ -5,6 +5,7 @@
   home-manager = {
     useGlobalPkgs = true;
     useUserPackages = true;
+    startAsUserService = true;
     extraSpecialArgs = {inherit inputs;};
     sharedModules = [
       ../../mods/home/main.nix
