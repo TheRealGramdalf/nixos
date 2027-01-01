@@ -15,6 +15,7 @@
   };
   users.mutableUsers = false;
   users.users."gramdalf" = {
+    home = "/home/gramdalf";
     isNormalUser = true;
     extraGroups =
       [

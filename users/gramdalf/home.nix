@@ -4,8 +4,6 @@
   ...
 }: {
   home = {
-    username = "gramdalf";
-    homeDirectory = "/home/gramdalf";
     stateVersion = "26.05";
     shellAliases = {
       lla = "ls -la";
