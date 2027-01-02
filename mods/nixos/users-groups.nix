@@ -3,6 +3,7 @@
   lib,
   utils,
   pkgs,
+  modulesPath,
   ...
 }:
 
@@ -899,7 +900,7 @@ in
                   p.JSON
                 ])
               }/bin/perl \
-              -w ${./update-users-groups.pl} ${spec}
+              -w ${modulesPath}/config/update-users-groups.pl ${spec}
             '';
           }
         else
