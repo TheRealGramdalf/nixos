@@ -73,7 +73,7 @@ they are constant, anywhere is fine
 Gramdalf
  — 
 7/27/25, 10:52 AM
-> Ok last question until I remember something else - my printer has two Z axis motors, and two Z limit switches. How would you go about making sure both motors are keeping the linear rails parrallel to the printer (I think it's called Z axis twist)? or is there a specific homing routine for these kinds of printers utilizing the BLTouch alone?
+> Ok last question until I remember something else - my printer has two Z axis motors, and two Z limit switches. How would you go about making sure both motors are keeping the linear rails parallel to the printer (I think it's called Z axis twist)? or is there a specific homing routine for these kinds of printers utilizing the BLTouch alone?
 
 
 JamesH[Ender3v2,Micron+]
