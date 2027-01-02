@@ -32,6 +32,7 @@ In no particular order:
         - assertion edited for code correctness https://github.com/NixOS/nixpkgs/commit/1438803fb5b6797869f6663e8fb35f833607e53e
         - useradd 32 char limit discussion on the arch forums https://bbs.archlinux.org/viewtopic.php?id=251984
         - modern useradd name length limit https://www.man7.org/linux/man-pages/man8/useradd.8.html
+        - userborn has no length limit https://github.com/nikstur/userborn/blob/ad1c98b0219706e03b3752f814df85bc6a347516/rust/userborn/src/config.rs#L20
 ```nix
 {
   apply =                                                                                                
