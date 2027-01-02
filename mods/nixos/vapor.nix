@@ -4,7 +4,7 @@
   pkgs,
   ...
 }: let
-  cfg = config.tomeutils.vapor;
+  cfg = config.tome.vapor;
   gamescopeCfg = config.programs.gamescope;
 
   extraCompatPaths = lib.makeSearchPathOutput "steamcompattool" "" cfg.extraCompatPackages;
@@ -31,7 +31,7 @@
       passthru.providedSessions = ["steam"];
     };
 in {
-  options.tomeutils.vapor = {
+  options.tome.vapor = {
     enable = lib.mkEnableOption "steam";
 
     package = lib.mkOption {

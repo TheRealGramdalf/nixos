@@ -6,9 +6,9 @@
 }: let
   inherit (lib.types) listOf str nullOr bool;
   inherit (lib) mkEnableOption mkMerge mkOption mkIf;
-  cfg = config.tomeutils.adhde;
+  cfg = config.tome.adhde;
 in {
-  options.tomeutils.adhde = {
+  options.tome.adhde = {
     enable = mkEnableOption "ADHDE, a set of usable Hyprland defaults for the scatterbrained" // {default = false;};
 
     udiskie = {

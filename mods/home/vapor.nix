@@ -6,8 +6,8 @@
   ...
 }: let
   inherit (lib) mkEnableOption mkIf;
-  cfg = config.tomeutils.vapor;
-  oscfg = osConfig.tomeutils.vapor;
+  cfg = config.tome.vapor;
+  oscfg = osConfig.tome.vapor;
   gamescopeCfg = osConfig.programs.gamescope;
   extraCompatPaths = lib.makeSearchPathOutput "steamcompattool" "" oscfg.extraCompatPackages;
 
@@ -19,13 +19,13 @@
       gamescope --steam ${toString oscfg.gamescopeSession.args} -- steam ${toString oscfg.gamescopeSession.steamArgs}
     '';
 in {
-  options.tomeutils.vapor = {
+  options.tome.vapor = {
     enable = mkEnableOption "steam";
   };
   config = mkIf cfg.enable {
     assertions = [
       {
-        assertion = osConfig.tomeutils.vapor.enable;
+        assertion = osConfig.tome.vapor.enable;
         message = "Vapor must be enabled system-wide for steam to work properly";
       }
     ];

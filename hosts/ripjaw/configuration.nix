@@ -1,5 +1,5 @@
 {pkgs, ...}: {
-  tomeutils.vapor = {
+  tome.vapor = {
     enable = true;
     extraCompatPackages = [
       pkgs.proton-ge-bin

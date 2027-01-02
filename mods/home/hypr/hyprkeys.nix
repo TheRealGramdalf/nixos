@@ -7,10 +7,10 @@
 }: let
   inherit (lib) types;
   inherit (lib) mkEnableOption mkMerge mkOption mkIf;
-  cfg = config.tomeutils.hyprkeys;
+  cfg = config.tome.hyprkeys;
 in {
   ###### Definition
-  options.tomeutils.hyprkeys = {
+  options.tome.hyprkeys = {
     enable =
       mkEnableOption "selected keybinds"
       // {default = config.wayland.windowManager.hyprland.enable;};

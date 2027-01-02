@@ -85,7 +85,7 @@
     pkgs.qmk
     pkgs.vial
   ];
-  tomeutils = {
+  tome = {
     vapor = {
       enable = true;
       extraCompatPackages = [

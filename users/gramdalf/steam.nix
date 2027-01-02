@@ -1,3 +1,3 @@
 {
-  tomeutils.vapor.enable = true;
+  tome.vapor.enable = true;
 }

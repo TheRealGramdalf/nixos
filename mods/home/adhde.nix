@@ -7,12 +7,12 @@
   ...
 }: let
   inherit (lib) mkEnableOption mkMerge mkIf;
-  cfg = config.tomeutils.adhde;
+  cfg = config.tome.adhde;
 in {
   #imports = [
   #  inputs.anyrun.homeManagerModules.default
   #];
-  options.tomeutils.adhde = {
+  options.tome.adhde = {
     enable = mkEnableOption "ADHDE, a set of usable Hyprland defaults for the scatterbrained" // {default = false;};
 
     anyrun = {
@@ -153,7 +153,7 @@ in {
     (mkIf cfg.hyprlock.enable {
       assertions = [
         {
-          assertion = osConfig.tomeutils.adhde.enable;
+          assertion = osConfig.tome.adhde.enable;
           message = "`hyprlock` requires OS level PAM configuration to work properly. Enable the NixOS Module to set it up.";
         }
       ];
